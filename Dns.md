@@ -23,18 +23,18 @@ le fichier named.conf contient seulement un lien vers le fichier named.conf.loca
 > include "/etc/bind/named.conf.local";
 
 ## named.conf.local
-include "/etc/bind/zones.rfc1918";
+<include "/etc/bind/zones.rfc1918";
 
 zone "marquebreucq.ephec-ti.be"{
         type master;;// utiliser pour dire que le dns est un dns maitre
         file "/etc/bind/db.marquebreucq.ephec-ti.be";
-};
+};>
 
 ## db.marquebreucq.ephec-ti.be
 
 le fichier db.marquebreucq.ephec-ti.be contient le fichier de zone du dns
 
-$TTL 604900
+<$TTL 604900
 $ORIGIN marquebreucq.ephec-ti.be
 @ IN SOA   ns1.marquebreucq.ephec-ti.be HE201175.students.ephec.be (
              3       ; Serial
@@ -53,7 +53,7 @@ _sip._udp.marquebreucq.ephec-ti.be. SRV 10 10 5060 voip.marquebreucq.ephec-ti.be
 voip  IN A 51.255.40.169
 
 ns1     IN      A   51.255.40.169
-mail    IN  A   51.255.40.169
+mail    IN  A   51.255.40.169>
 
 
       

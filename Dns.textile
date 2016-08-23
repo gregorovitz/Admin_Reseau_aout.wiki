@@ -1,8 +1,9 @@
 # comment installer un serveur dns
 
 installer Ubuntu 14.04 et ouvrir le port 53
->  sudo docker run -d -ti --name=dns  -p 53:53/udp -v /dns/conf:/etc/bind ubuntu 
+>  <pre><code>sudo docker run -d -ti --name=dns  -p 53:53/udp -v /dns/conf:/etc/bind ubuntu 
 
+</code></pre>
 entrer dans le container
 > sudo docker attach dns
 

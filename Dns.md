@@ -1,4 +1,4 @@
-# comment installer un serveur dns
+``# comment installer un serveur dns
 
 installer Ubuntu 14.04 et ouvrir le port 53
 >  sudo docker run -d -ti --name=dns  -p 53:53/udp -v /dns/conf:/etc/bind ubuntu 
@@ -34,7 +34,7 @@ zone "marquebreucq.ephec-ti.be"{
 
 le fichier db.marquebreucq.ephec-ti.be contient le fichier de zone du dns
 
-<$TTL 604900
+`$TTL 604900
 $ORIGIN marquebreucq.ephec-ti.be
 @ IN SOA   ns1.marquebreucq.ephec-ti.be HE201175.students.ephec.be (
              3       ; Serial
@@ -53,7 +53,7 @@ _sip._udp.marquebreucq.ephec-ti.be. SRV 10 10 5060 voip.marquebreucq.ephec-ti.be
 voip  IN A 51.255.40.169
 
 ns1     IN      A   51.255.40.169
-mail    IN  A   51.255.40.169>
+mail    IN  A   51.255.40.169`
 
 
       

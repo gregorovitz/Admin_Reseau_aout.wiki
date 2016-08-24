@@ -62,5 +62,9 @@ blabla
 .
 QUIT
 `
+# Ressources
 
+https://www.linode.com/docs/email/postfix/email-with-postfix-dovecot-and-mysql
+
+http://www.stefan-seelmann.de/wiki/mailserver-postfix-dovecot
 

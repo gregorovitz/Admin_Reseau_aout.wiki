@@ -56,4 +56,7 @@ voip  IN A 51.255.40.169
 ns1     IN      A   51.255.40.169
 mail    IN  A   51.255.40.169</code></pre>
 
+# Ressources
 
+https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-ubuntu-14-04
+https://help.ubuntu.com/community/BIND9ServerHowto

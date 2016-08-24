@@ -51,12 +51,12 @@ ajouter dans le fichier dovecot.conf les lignes suivante
 
 # Envoi mail
 `
-telnet 51.255.34.191 25 
-HELO wt12.ephec-ti.be 
-MAIL FROM:kevin@wt12.ephec-ti.be
+telnet 51.255.40.169 25 
+HELO marquebreucq.ephec-ti.be 
+MAIL FROM:admin@marquebreucq.ephec-ti.be
 RCPT TO:tonAdresseMail
 DATA
-Reply-to: kevin@wt12.ephec-ti.be
+Reply-to: admin@marqubreucq.ephec-ti.be
 Subject: test de message
 blabla
 .
